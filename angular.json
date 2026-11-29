@@ -31,7 +31,7 @@
             "server": "src/main.server.ts",
             "outputMode": "server",
             "security": {
-              "allowedHosts": []
+              "allowedHosts": ["direct-to-whatsapp-1.onrender.com"]
             },
             "ssr": {
               "entry": "src/server.ts"
